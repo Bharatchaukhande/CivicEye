@@ -17,3 +17,41 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+# Old project backups
+/backend_old/
+/frontend_old/
+/backend_backup/
+/frontend_backup/
+
+# Database backups
+*.dump
+*.backup
+
+# Local import scripts
+/import-districts.sql
+/import-areas.sql
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+node_modules/
+target/
+dist/
+
+# Logs and temporary files
+*.log
+gemini-test.json
+
+# IDE files
+.idea/
+.vscode/
+
+# Archives
+*.zip
+*.7z
+
+
+*.bak

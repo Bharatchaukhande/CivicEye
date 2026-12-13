@@ -1,0 +1,119 @@
+
+.sidebar {
+  position: sticky;
+  top: 73px;
+  grid-column: 1;
+  align-self: start;
+
+  width: 100%;
+  min-width: 0;
+  height: calc(100vh - 73px);
+
+  background: var(--bg);
+  border-right: 1px solid var(--border);
+
+  padding: 12px 40px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Section headings */
+
+.sidebar h4 {
+  margin: 20px 12px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Navigation items */
+
+.side-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text);
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.side-item:hover {
+  background: var(--surface-hover);
+}
+
+.side-item.active {
+  background: var(--active-bg);
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Sidebar divider */
+
+.sidebar hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 16px 0;
+}
+
+/* Sidebar scrollbar */
+
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 10px;
+}
+
+.sidebar:hover::-webkit-scrollbar-thumb {
+  background: var(--border-hover);
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Smaller desktop screens */
+
+@media (max-width: 1400px) {
+  .sidebar {
+    padding: 12px 16px;
+  }
+}
+
+/* Tablet screens */
+
+@media (max-width: 1000px) {
+  .sidebar {
+    padding: 12px;
+  }
+}
+
+/* Mobile screens */
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+}

@@ -1,0 +1,102 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 54px;
+  padding: 0 14px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.navbar .brand {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  cursor: pointer;
+}
+
+.navbar-search {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(700px, 40vw);
+  height: 48px;
+  margin: 0;
+  padding: 0 20px;
+  font-size: 16px;
+  text-align: center;
+  border: 1px solid transparent;
+  background: var(--input-bg);
+  color: var(--text);
+  border-radius: 999px;
+}
+
+.navbar-search::placeholder {
+  color: var(--navbar-muted);
+}
+
+.navbar-search:hover {
+  background: var(--navbar-hover);
+}
+
+.navbar-search:focus {
+  outline: none;
+  border-color: var(--navbar-muted);
+}
+
+.navbar-btn {
+  padding: 12px 20px;
+  background: #2563eb;
+  color: #fff;
+  border: 0;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar-btn:hover {
+  background: #1d4ed8;
+}
+
+.theme-btn {
+  padding: 12px 16px;
+  background: var(--navbar-search-bg);
+  color: var(--navbar-text);
+  border: none;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.theme-btn:hover {
+  background: var(--navbar-hover);
+}
+
+/* Light theme */
+
+:root,
+[data-theme="light"] {
+  --navbar-bg: #ffffff;
+  --navbar-text: #0f1419;
+  --navbar-border: #e0e0e0;
+  --navbar-search-bg: #e9eef0;
+  --navbar-hover: #dce3e7;
+  --navbar-muted: #576f76;
+}
+
+/* Dark theme */
+
+[data-theme="dark"] {
+  --navbar-bg: #0f1416;
+  --navbar-text: #f2f4f5;
+  --navbar-border: #343a3d;
+  --navbar-search-bg: #272f33;
+  --navbar-hover: #374247;
+  --navbar-muted: #8ba2ad;
+}
