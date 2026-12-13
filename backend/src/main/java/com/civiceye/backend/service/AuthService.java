@@ -204,12 +204,19 @@ public class AuthService {
             );
         }
 
-        if (user.getAccountStatus() != AccountStatus.ACTIVE) {
-            throw new ResponseStatusException(
-                HttpStatus.FORBIDDEN,
-                "Account is not active"
-            );
-        }
+       if (user.getAccountStatus() == AccountStatus.PENDING) {
+    throw new ResponseStatusException(
+        HttpStatus.FORBIDDEN,
+        "Your account is pending admin approval"
+    );
+}
+
+if (user.getAccountStatus() != AccountStatus.ACTIVE) {
+    throw new ResponseStatusException(
+        HttpStatus.FORBIDDEN,
+        "Account is not active"
+    );
+}
 
         String token = jwtService.generateToken(user);
 
